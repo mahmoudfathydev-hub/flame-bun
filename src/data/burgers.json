@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Flame Burger",
+    "description": "Juicy beef patty with lettuce, tomato, onion, and our signature flame sauce",
+    "price": 12.99,
+    "image": "/images/burger8.png",
+    "category": "Classic",
+    "spiceLevel": "Mild",
+    "isBestSeller": true
+  },
+  {
+    "id": 2,
+    "name": "Inferno Deluxe",
+    "description": "Double patty with ghost pepper cheese, jalapeños, and fiery sriracha mayo",
+    "price": 15.99,
+    "image": "/images/burger5.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": true
+  },
+  {
+    "id": 3,
+    "name": "BBQ Bacon Blast",
+    "description": "Smoky BBQ sauce, crispy bacon, cheddar cheese, and onion rings",
+    "price": 14.99,
+    "image": "/images/burger9.png",
+    "category": "BBQ",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 4,
+    "name": "Mushroom Swiss Supreme",
+    "description": "Sautéed mushrooms, Swiss cheese, garlic aioli on a brioche bun",
+    "price": 13.99,
+    "image": "/images/burger12.png",
+    "category": "Classic",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 5,
+    "name": "Hellfire Challenge",
+    "description": "Triple patty with Carolina Reaper, habanero, and devil's blood sauce",
+    "price": 18.99,
+    "image": "/images/burger8.png",
+    "category": "Challenge",
+    "spiceLevel": "Extreme",
+    "isBestSeller": false
+  },
+  {
+    "id": 6,
+    "name": "Blue Cheese Blaze",
+    "description": "Angus beef, blue cheese crumbles, caramelized onions, buffalo sauce",
+    "price": 14.99,
+    "image": "/images/burger9.png",
+    "category": "Gourmet",
+    "spiceLevel": "Medium",
+    "isBestSeller": true
+  },
+  {
+    "id": 7,
+    "name": "Smokehouse Inferno",
+    "description": "Smoked gouda, pulled pork, coleslaw, chipotle mayo, pickles",
+    "price": 16.99,
+    "image": "/images/burger7.png",
+    "category": "BBQ",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 8,
+    "name": "Volcanic Veggie",
+    "description": "Black bean patty, pepper jack, grilled peppers, spicy avocado spread",
+    "price": 11.99,
+    "image": "/images/burger10.png",
+    "category": "Vegetarian",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 9,
+    "name": "Dragon's Breath Burger",
+    "description": "Wagyu beef, dragon cheese, wasabi mayo, pickled ginger, sesame seeds",
+    "price": 22.99,
+    "image": "/images/burger8.png",
+    "category": "Gourmet",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 10,
+    "name": "Firecracker Fusion",
+    "description": "Korean BBQ beef, kimchi, gochujang, fried egg, scallions",
+    "price": 15.99,
+    "image": "/images/burger6.png",
+    "category": "Fusion",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 11,
+    "name": "Blazing Bacon Ranch",
+    "description": "Double bacon, pepper jack, ranch dressing, crispy onions, jalapeños",
+    "price": 16.99,
+    "image": "/images/burger12.png",
+    "category": "Bacon",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 12,
+    "name": "Scorching Swiss Mushroom",
+    "description": "Portobello mushrooms, Swiss, truffle oil, arugula, garlic aioli",
+    "price": 14.99,
+    "image": "/images/burger7.png",
+    "category": "Gourmet",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 13,
+    "name": "Napalm Nightmare",
+    "description": "Quadruple patty, ghost pepper, habanero, cayenne, devil's sauce",
+    "price": 24.99,
+    "image": "/images/burger7.png",
+    "category": "Challenge",
+    "spiceLevel": "Extreme",
+    "isBestSeller": true
+  },
+  {
+    "id": 14,
+    "name": "Cajun Fire Storm",
+    "description": "Cajun spiced beef, pepper jack, remoulade, fried pickles, hot sauce",
+    "price": 15.99,
+    "image": "/images/burger10.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 15,
+    "name": "Smoldering Stilton",
+    "description": "Stilton cheese, caramelized onions, fig jam, walnuts, brioche",
+    "price": 16.99,
+    "image": "/images/burger10.png",
+    "category": "Gourmet",
+    "spiceLevel": "Mild",
+    "isBestSeller": true
+  },
+  {
+    "id": 16,
+    "name": "Habanero Hottie",
+    "description": "Habanero glazed patty, pepper jack, mango salsa, cilantro lime",
+    "price": 13.99,
+    "image": "/images/burger7.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 17,
+    "name": "Chili Con Carne",
+    "description": "Beef patty topped with chili, cheddar, onions, sour cream, jalapeños",
+    "price": 14.99,
+    "image": "/images/burger6.png",
+    "category": "Tex-Mex",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 18,
+    "name": "Thai Heat Wave",
+    "description": "Thai spiced beef, peanut sauce, pickled vegetables, cilantro, lime",
+    "price": 15.99,
+    "image": "/images/burger12.png",
+    "category": "Fusion",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 19,
+    "name": "Devil's Delight",
+    "description": "Spicy beef, devil's food bacon, ghost pepper cheese, hellfire mayo",
+    "price": 17.99,
+    "image": "/images/burger10.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 20,
+    "name": "Smoky Chipotle",
+    "description": "Chipotle seasoned patty, smoked gouda, chipotle mayo, red onions",
+    "price": 13.99,
+    "image": "/images/burger5.png",
+    "category": "BBQ",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 21,
+    "name": "Blazing Blue Cheese",
+    "description": "Blue cheese, buffalo sauce, celery salt, crispy onions, hot sauce",
+    "price": 14.99,
+    "image": "/images/burger8.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 22,
+    "name": "Fire Grilled Classic",
+    "description": "Classic beef with fire-roasted tomatoes, grilled onions, special sauce",
+    "price": 12.99,
+    "image": "/images/burger7.png",
+    "category": "Classic",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 23,
+    "name": "Jalapeño Popper",
+    "description": "Cream cheese, jalapeños, bacon, cheddar, ranch dressing",
+    "price": 14.99,
+    "image": "/images/burger8.png",
+    "category": "Spicy",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 24,
+    "name": "Inferno Italian",
+    "description": "Italian sausage, pepperoni, mozzarella, marinara, hot giardiniera",
+    "price": 15.99,
+    "image": "/images/burger7.png",
+    "category": "Fusion",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 25,
+    "name": "Carolina Reaper Challenge",
+    "description": "Single patty with Carolina Reaper, warning: extremely hot",
+    "price": 19.99,
+    "image": "/images/burger8.png",
+    "category": "Challenge",
+    "spiceLevel": "Extreme",
+    "isBestSeller": false
+  },
+  {
+    "id": 26,
+    "name": "Spicy Southwest",
+    "description": "Southwest spiced beef, pepper jack, avocado, pico de gallo, chipotle",
+    "price": 14.99,
+    "image": "/images/burger5.png",
+    "category": "Tex-Mex",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 27,
+    "name": "Fiery Feta",
+    "description": "Lamb patty, feta cheese, roasted peppers, tzatziki, hot sauce",
+    "price": 16.99,
+    "image": "/images/burger10.png",
+    "category": "Mediterranean",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 28,
+    "name": "Blazing Bacon BBQ",
+    "description": "Triple bacon, BBQ sauce, onion rings, cheddar, crispy onions",
+    "price": 17.99,
+    "image": "/images/burger5.png",
+    "category": "BBQ",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 29,
+    "name": "Hot Honey Burger",
+    "description": "Beef patty, hot honey, pepper jack, pickles, bacon, brioche bun",
+    "price": 14.99,
+    "image": "/images/burger11.png",
+    "category": "Spicy",
+    "spiceLevel": "Medium",
+    "isBestSeller": true
+  },
+  {
+    "id": 30,
+    "name": "Szechuan Fire",
+    "description": "Szechuan spiced beef, pickled mustard greens, chili oil, sesame",
+    "price": 15.99,
+    "image": "/images/burger8.png",
+    "category": "Fusion",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 31,
+    "name": "Ghost Pepper Grill",
+    "description": "Ghost pepper infused patty, ghost cheese, ghost pepper mayo",
+    "price": 16.99,
+    "image": "/images/burger10.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 32,
+    "name": "Smoldering Shroom",
+    "description": "Mixed mushrooms, truffle oil, gruyere, garlic, arugula",
+    "price": 13.99,
+    "image": "/images/burger5.png",
+    "category": "Vegetarian",
+    "spiceLevel": "Mild",
+    "isBestSeller": true
+  },
+  {
+    "id": 33,
+    "name": "Vindaloo Volcano",
+    "description": "Vindaloo spiced beef, mango chutney, pickled onions, yogurt sauce",
+    "price": 15.99,
+    "image": "/images/burger9.png",
+    "category": "Indian",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 34,
+    "name": "Crazy Cajun",
+    "description": "Cajun blackened, andouille sausage, remoulade, fried green tomatoes",
+    "price": 16.99,
+    "image": "/images/burger5.png",
+    "category": "Cajun",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 35,
+    "name": "Blazing Buffalo",
+    "description": "Buffalo spiced patty, blue cheese, celery, carrots, buffalo sauce",
+    "price": 13.99,
+    "image": "/images/burger10.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": true
+  },
+  {
+    "id": 36,
+    "name": "Fire Roasted Veggie",
+    "description": "Grilled vegetables, halloumi, harissa mayo, arugula, ciabatta",
+    "price": 12.99,
+    "image": "/images/burger10.png",
+    "category": "Vegetarian",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 37,
+    "name": "Habanero Hellfire",
+    "description": "Habanero glazed, ghost pepper cheese, habanero relish, hell sauce",
+    "price": 17.99,
+    "image": "/images/burger6.png",
+    "category": "Challenge",
+    "spiceLevel": "Extreme",
+    "isBestSeller": false
+  },
+  {
+    "id": 38,
+    "name": "Smoked Paprika",
+    "description": "Paprika seasoned, smoked gouda, roasted peppers, garlic aioli",
+    "price": 13.99,
+    "image": "/images/burger7.png",
+    "category": "BBQ",
+    "spiceLevel": "Mild",
+    "isBestSeller": true
+  },
+  {
+    "id": 39,
+    "name": "Spicy Sriracha",
+    "description": "Sriracha glazed, pepper jack, pickled daikon, cilantro, sesame",
+    "price": 14.99,
+    "image": "/images/burger9.png",
+    "category": "Asian",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 40,
+    "name": "Inferno Bacon",
+    "description": "Double bacon, ghost pepper cheese, spicy bacon jam, jalapeños",
+    "price": 18.99,
+    "image": "/images/burger9.png",
+    "category": "Bacon",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 41,
+    "name": "Thai Chili Burger",
+    "description": "Thai chili spiced, peanut sauce, fresh basil, lime, bean sprouts",
+    "price": 14.99,
+    "image": "/images/burger8.png",
+    "category": "Thai",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 42,
+    "name": "Devil's BBQ",
+    "description": "Devil's food rub, BBQ sauce, burnt ends, coleslaw, pickles",
+    "price": 16.99,
+    "image": "/images/burger10.png",
+    "category": "BBQ",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 43,
+    "name": "Firecracker Chicken",
+    "description": "Spicy chicken patty, pepper jack, avocado, chipotle mayo, lime",
+    "price": 12.99,
+    "image": "/images/burger11.png",
+    "category": "Poultry",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 44,
+    "name": "Blazing Blue",
+    "description": "Blue cheese, bacon jam, fig jam, arugula, balsamic glaze",
+    "price": 15.99,
+    "image": "/images/burger9.png",
+    "category": "Gourmet",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 45,
+    "name": "Habanero Honey",
+    "description": "Habanero honey glazed, goat cheese, prosciutto, arugula, brioche",
+    "price": 16.99,
+    "image": "/images/burger8.png",
+    "category": "Gourmet",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 46,
+    "name": "Spicy Chimichurri",
+    "description": "Chimichurri marinated, provolone, grilled onions, tomatoes",
+    "price": 14.99,
+    "image": "/images/burger6.png",
+    "category": "Latin",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 47,
+    "name": "Fire Starter",
+    "description": "Beginner spice, cheddar, pickles, onions, ketchup, mustard",
+    "price": 10.99,
+    "image": "/images/burger5.png",
+    "category": "Classic",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 48,
+    "name": "Blazing Mushroom",
+    "description": "Portobello, truffle, gruyere, caramelized onions, garlic aioli",
+    "price": 14.99,
+    "image": "/images/burger9.png",
+    "category": "Vegetarian",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 49,
+    "name": "Inferno Turkey",
+    "description": "Spicy turkey, pepper jack, avocado, bacon, sriracha mayo",
+    "price": 13.99,
+    "image": "/images/burger6.png",
+    "category": "Poultry",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 50,
+    "name": "Fire Roasted Corn",
+    "description": "Corn salsa, cotija cheese, lime crema, cilantro, jalapeños",
+    "price": 13.99,
+    "image": "/images/burger7.png",
+    "category": "Tex-Mex",
+    "spiceLevel": "Medium",
+    "isBestSeller": true
+  },
+  {
+    "id": 51,
+    "name": "Blazing Brie",
+    "description": "Brie cheese, fig jam, prosciutto, arugula, balsamic reduction",
+    "price": 15.99,
+    "image": "/images/burger12.png",
+    "category": "Gourmet",
+    "spiceLevel": "Mild",
+    "isBestSeller": true
+  },
+  {
+    "id": 52,
+    "name": "Spicy Lamb",
+    "description": "Lamb patty, feta, tzatziki, roasted peppers, olives, oregano",
+    "price": 16.99,
+    "image": "/images/burger9.png",
+    "category": "Mediterranean",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 53,
+    "name": "Hellfire Double",
+    "description": "Double patty, ghost pepper, habanero, devil's sauce, warning",
+    "price": 19.99,
+    "image": "/images/burger9.png",
+    "category": "Challenge",
+    "spiceLevel": "Extreme",
+    "isBestSeller": false
+  },
+  {
+    "id": 54,
+    "name": "Smoked Brisket",
+    "description": "Brisket patty, smoked gouda, BBQ sauce, onion rings, coleslaw",
+    "price": 17.99,
+    "image": "/images/burger5.png",
+    "category": "BBQ",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 55,
+    "name": "Fire Grilled Pineapple",
+    "description": "Grilled pineapple, teriyaki, pepper jack, bacon, sesame seeds",
+    "price": 14.99,
+    "image": "/images/burger6.png",
+    "category": "Hawaiian",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 56,
+    "name": "Blazing Buffalo Chicken",
+    "description": "Buffalo chicken, blue cheese, celery, carrots, buffalo sauce",
+    "price": 12.99,
+    "image": "/images/burger12.png",
+    "category": "Poultry",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 57,
+    "name": "Spicy Kimchi",
+    "description": "Kimchi, gochujang, pork belly, sesame oil, scallions, egg",
+    "price": 15.99,
+    "image": "/images/burger11.png",
+    "category": "Korean",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 58,
+    "name": "Fire Roasted Beet",
+    "description": "Beet patty, goat cheese, arugula, balsamic, walnuts, honey",
+    "price": 13.99,
+    "image": "/images/burger6.png",
+    "category": "Vegetarian",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 59,
+    "name": "Inferno Nacho",
+    "description": "Nacho cheese, jalapeños, tortilla strips, salsa, sour cream",
+    "price": 14.99,
+    "image": "/images/burger9.png",
+    "category": "Tex-Mex",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 60,
+    "name": "Blazing Breakfast",
+    "description": "Beef patty, fried egg, bacon, cheese, hash browns, hot sauce",
+    "price": 15.99,
+    "image": "/images/burger9.png",
+    "category": "Breakfast",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 61,
+    "name": "Spicy Curry",
+    "description": "Curry spiced beef, mango chutney, pickled onions, yogurt sauce",
+    "price": 14.99,
+    "image": "/images/burger7.png",
+    "category": "Indian",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 62,
+    "name": "Fire Crusted",
+    "description": "Fire crusted beef, aged cheddar, caramelized onions, special sauce",
+    "price": 13.99,
+    "image": "/images/burger11.png",
+    "category": "Classic",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 63,
+    "name": "Blazing Bleu",
+    "description": "Bleu cheese, bacon, caramelized onions, walnuts, fig jam",
+    "price": 15.99,
+    "image": "/images/burger10.png",
+    "category": "Gourmet",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 64,
+    "name": "Spicy Peri Peri",
+    "description": "Peri peri spiced, feta, roasted peppers, peri peri mayo, lime",
+    "price": 14.99,
+    "image": "/images/burger8.png",
+    "category": "African",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 65,
+    "name": "Hellfire Triple",
+    "description": "Triple patty, ghost pepper, habanero, devil's blood, extreme warning",
+    "price": 22.99,
+    "image": "/images/burger7.png",
+    "category": "Challenge",
+    "spiceLevel": "Extreme",
+    "isBestSeller": false
+  },
+  {
+    "id": 66,
+    "name": "Smoked Salmon",
+    "description": "Salmon patty, cream cheese, capers, red onion, dill, lemon",
+    "price": 16.99,
+    "image": "/images/burger7.png",
+    "category": "Seafood",
+    "spiceLevel": "Mild",
+    "isBestSeller": true
+  },
+  {
+    "id": 67,
+    "name": "Fire Roasted Garlic",
+    "description": "Roasted garlic, parmesan, arugula, balsamic, truffle oil",
+    "price": 14.99,
+    "image": "/images/burger5.png",
+    "category": "Gourmet",
+    "spiceLevel": "Mild",
+    "isBestSeller": false
+  },
+  {
+    "id": 68,
+    "name": "Blazing Jalapeño",
+    "description": "Jalapeño patty, pepper jack, cream cheese, bacon, ranch dressing",
+    "price": 14.99,
+    "image": "/images/burger5.png",
+    "category": "Spicy",
+    "spiceLevel": "Hot",
+    "isBestSeller": false
+  },
+  {
+    "id": 69,
+    "name": "Spicy Harissa",
+    "description": "Harissa spiced, feta, roasted vegetables, tahini, cilantro",
+    "price": 14.99,
+    "image": "/images/burger7.png",
+    "category": "Mediterranean",
+    "spiceLevel": "Medium",
+    "isBestSeller": false
+  },
+  {
+    "id": 70,
+    "name": "Ultimate Inferno",
+    "description": "The final challenge: quadruple patty, all hot peppers, extreme sauce",
+    "price": 29.99,
+    "image": "/images/burger8.png",
+    "category": "Challenge",
+    "spiceLevel": "Extreme",
+    "isBestSeller": false
+  }
+]

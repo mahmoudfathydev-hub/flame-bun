@@ -1,0 +1,66 @@
+[
+  {
+    "id": 201,
+    "name": "Cola",
+    "description": "Classic refreshing cola",
+    "price": 2.99,
+    "image": "/images/drink1.png",
+    "category": "Drinks"
+  },
+  {
+    "id": 202,
+    "name": "Lemonade",
+    "description": "Fresh squeezed lemonade",
+    "price": 3.49,
+    "image": "/images/drink2.png",
+    "category": "Drinks"
+  },
+  {
+    "id": 203,
+    "name": "Iced Tea",
+    "description": "Sweet iced tea",
+    "price": 2.49,
+    "image": "/images/drink3.png",
+    "category": "Drinks"
+  },
+  {
+    "id": 204,
+    "name": "Orange Juice",
+    "description": "Freshly squeezed orange juice",
+    "price": 3.99,
+    "image": "/images/drink4.png",
+    "category": "Drinks"
+  },
+  {
+    "id": 205,
+    "name": "Milkshake",
+    "description": "Creamy vanilla milkshake",
+    "price": 4.99,
+    "image": "/images/drink5.png",
+    "category": "Drinks"
+  },
+  {
+    "id": 206,
+    "name": "Coffee",
+    "description": "Hot brewed coffee",
+    "price": 2.99,
+    "image": "/images/drink6.png",
+    "category": "Drinks"
+  },
+  {
+    "id": 207,
+    "name": "Water",
+    "description": "Bottled spring water",
+    "price": 1.99,
+    "image": "/images/drink7.png",
+    "category": "Drinks"
+  },
+  {
+    "id": 208,
+    "name": "Energy Drink",
+    "description": "Refreshing energy drink",
+    "price": 3.49,
+    "image": "/images/drink8.png",
+    "category": "Drinks"
+  }
+]

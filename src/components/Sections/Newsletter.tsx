@@ -1,81 +1,59 @@
-import React, { useState } from 'react';
-import Button from '../UI/Button';
+"use client";
+
+import React, { useState, useEffect } from "react";
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 const Newsletter = () => {
-  const [email, setEmail] = useState('');
-  const [agreed, setAgreed] = useState(false);
+  const [email, setEmail] = useState("");
+
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  }, []);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // Handle newsletter signup
-    console.log('Newsletter signup:', { email, agreed });
+    console.log("Newsletter signup:", { email });
   };
 
   return (
-    <section className="py-16 bg-red-600">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+    <section className="container mb-6 mx-auto max-w-[77.5rem]">
+      <div
+        data-aos="zoom-in"
+        className="bg-[#1a1a1a] rounded-[2.5rem] p-8 md:p-16 flex flex-col md:flex-row items-center justify-between gap-12 overflow-hidden relative"
+      >
+        <div className="absolute top-0 right-0 w-64 h-64 bg-red-600 rounded-full blur-3xl opacity-20 transform translate-x-1/2 -translate-y-1/2"></div>
+
+        <div className="w-full md:w-1/2 z-10">
+          <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
             Join the Flame & Bun Club
           </h2>
-          <p className="text-xl text-red-100 mb-8 max-w-2xl mx-auto">
-            Get secret deals and 20% off your first order! Be the first to know about new menu items and exclusive offers.
+          <p className="text-neutral-400 text-lg">
+            Get secret red pass and 20% off your first order!
           </p>
+        </div>
 
-          <form onSubmit={handleSubmit} className="max-w-md mx-auto">
-            <div className="flex flex-col sm:flex-row gap-3 mb-4">
-              <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="Enter your email address"
-                className="flex-1 px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-red-600"
-                required
-              />
-              <Button 
-                type="submit"
-                variant="primary"
-                className="bg-white text-red-600 hover:bg-gray-100 focus:ring-white"
-              >
-                Sign Up
-              </Button>
-            </div>
-
-            <div className="flex items-center justify-center text-sm">
-              <input
-                type="checkbox"
-                id="privacy"
-                checked={agreed}
-                onChange={(e) => setAgreed(e.target.checked)}
-                className="w-4 h-4 text-red-600 bg-white border-white rounded focus:ring-red-500 focus:ring-2 mr-2"
-                required
-              />
-              <label htmlFor="privacy" className="text-red-100">
-                I agree to the{' '}
-                <a href="#" className="text-white underline hover:no-underline">
-                  Privacy Policy
-                </a>
-                {' '}and{' '}
-                <a href="#" className="text-white underline hover:no-underline">
-                  Terms of Service
-                </a>
-              </label>
-            </div>
-          </form>
-
-          <div className="mt-8 flex justify-center space-x-6">
-            <div className="text-center">
-              <div className="text-2xl font-bold text-white">10K+</div>
-              <div className="text-red-100 text-sm">Happy Customers</div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl font-bold text-white">50+</div>
-              <div className="text-red-100 text-sm">Burger Varieties</div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl font-bold text-white">4.9★</div>
-              <div className="text-red-100 text-sm">Average Rating</div>
-            </div>
+        <div className="w-full md:w-1/2 flex items-center gap-4 z-10">
+          <div className="flex w-full max-w-md bg-neutral-800 rounded-full p-2 pl-6">
+            <input
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="Your email address"
+              className="bg-transparent border-none outline-none text-white w-full placeholder:text-neutral-500"
+              required
+            />
+            <button
+              type="submit"
+              onClick={handleSubmit}
+              className="bg-red-600 text-white rounded-full px-8 py-6 font-bold text-base hover:bg-red-700 transition-colors"
+            >
+              Sign up
+            </button>
           </div>
         </div>
       </div>

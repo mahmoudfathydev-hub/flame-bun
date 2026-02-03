@@ -37,22 +37,28 @@ const Navbar = () => {
               Home
             </Link>
             <Link
-              href="/locations"
-              className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-            >
-              Locations
-            </Link>
-            <Link
               href="/about"
               className="text-gray-700 hover:text-red-600 font-medium transition-colors"
             >
               About
             </Link>
             <Link
-              href="/menu"
+              href="/menu/burgers"
               className="text-gray-700 hover:text-red-600 font-medium transition-colors"
             >
               Menu
+            </Link>
+            <Link
+              href="/cart"
+              className="text-gray-700 hover:text-red-600 font-medium transition-colors"
+            >
+              Cart
+            </Link>
+            <Link
+              href="/favourites"
+              className="text-gray-700 hover:text-red-600 font-medium transition-colors"
+            >
+              Favourite
             </Link>
             <button className="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors font-medium">
               Order Online
@@ -132,7 +138,7 @@ const Navbar = () => {
                 About
               </Link>
               <Link
-                href="/menu"
+                href="/menu/burgers"
                 className="block px-3 py-2 text-gray-700 hover:text-red-600 font-medium"
               >
                 Menu

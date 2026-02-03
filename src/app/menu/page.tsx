@@ -1,9 +1,20 @@
+"use client";
+
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+
 export default function MenuPage() {
+  const router = useRouter();
+
+  useEffect(() => {
+    router.push("/menu/burgers");
+  }, [router]);
+
   return (
-    <div className="min-h-screen flex items-center justify-center">
+    <div className="min-h-screen bg-white flex items-center justify-center">
       <div className="text-center">
-        <h1 className="text-4xl font-bold text-gray-900 mb-4">Menu Page</h1>
-        <p className="text-lg text-gray-600">Menu page content will be here</p>
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-600 mx-auto mb-4"></div>
+        <p className="text-gray-600">Redirecting to menu...</p>
       </div>
     </div>
   );

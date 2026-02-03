@@ -1,4 +1,6 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from "react";
 
 const Testimonial = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -6,25 +8,28 @@ const Testimonial = () => {
   const testimonials = [
     {
       id: 1,
-      name: 'Sarah Johnson',
-      label: 'Verified Foodie',
-      content: 'Absolutely the best burgers I\'ve ever had! The quality is consistently amazing, and the flavors are out of this world. Flame & Bun has become my go-to spot for satisfying my burger cravings.',
-      rating: 5
+      name: "Sarah Johnson",
+      label: "Verified Foodie",
+      content:
+        "Absolutely the best burgers I've ever had! The quality is consistently amazing, and the flavors are out of this world. Flame & Bun has become my go-to spot for satisfying my burger cravings.",
+      rating: 5,
     },
     {
       id: 2,
-      name: 'Mike Chen',
-      label: 'Verified Foodie',
-      content: 'As someone who\'s tried burgers all over the city, I can confidently say Flame & Bun stands out. The attention to detail and fresh ingredients make all the difference.',
-      rating: 5
+      name: "Mike Chen",
+      label: "Verified Foodie",
+      content:
+        "As someone who's tried burgers all over the city, I can confidently say Flame & Bun stands out. The attention to detail and fresh ingredients make all the difference.",
+      rating: 5,
     },
     {
       id: 3,
-      name: 'Emily Rodriguez',
-      label: 'Verified Foodie',
-      content: 'The Chef\'s Specials are incredible! Every visit is a new adventure. The staff is friendly and the service is always top-notch. Highly recommend!',
-      rating: 5
-    }
+      name: "Emily Rodriguez",
+      label: "Verified Foodie",
+      content:
+        "The Chef's Specials are incredible! Every visit is a new adventure. The staff is friendly and the service is always top-notch. Highly recommend!",
+      rating: 5,
+    },
   ];
 
   const currentTestimonial = testimonials[currentIndex];
@@ -34,7 +39,9 @@ const Testimonial = () => {
   };
 
   const prevTestimonial = () => {
-    setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
+    setCurrentIndex(
+      (prev) => (prev - 1 + testimonials.length) % testimonials.length,
+    );
   };
 
   const goToTestimonial = (index: number) => {
@@ -42,7 +49,7 @@ const Testimonial = () => {
   };
 
   return (
-    <section className="py-16 bg-gray-50">
+    <section data-aos="fade-up" className="py-16 bg-gray-50 w-full">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -91,8 +98,18 @@ const Testimonial = () => {
               className="p-2 rounded-full hover:bg-gray-100 transition-colors"
               aria-label="Previous testimonial"
             >
-              <svg className="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+              <svg
+                className="w-6 h-6 text-gray-600"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M15 19l-7-7 7-7"
+                />
               </svg>
             </button>
 
@@ -103,7 +120,7 @@ const Testimonial = () => {
                   key={index}
                   onClick={() => goToTestimonial(index)}
                   className={`w-2 h-2 rounded-full transition-colors ${
-                    index === currentIndex ? 'bg-red-600' : 'bg-gray-300'
+                    index === currentIndex ? "bg-red-600" : "bg-gray-300"
                   }`}
                   aria-label={`Go to testimonial ${index + 1}`}
                 />
@@ -115,8 +132,18 @@ const Testimonial = () => {
               className="p-2 rounded-full hover:bg-gray-100 transition-colors"
               aria-label="Next testimonial"
             >
-              <svg className="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              <svg
+                className="w-6 h-6 text-gray-600"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M9 5l7 7-7 7"
+                />
               </svg>
             </button>
           </div>

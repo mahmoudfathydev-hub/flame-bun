@@ -1,10 +1,28 @@
+"use client";
+
+import React, { useEffect } from "react";
+import AOS from "aos";
+import "aos/dist/aos.css";
+import AboutHero from "./components/AboutHero";
+import OurStory from "./components/OurStory";
+import CoreValues from "./components/CoreValues";
+import SeeTheSizzle from "./components/SeeTheSizzle";
+
 export default function AboutPage() {
+  useEffect(() => {
+    AOS.init({
+      duration: 800,
+      once: true,
+      offset: 100,
+    });
+  }, []);
+
   return (
-    <div className="min-h-screen flex items-center justify-center">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold text-gray-900 mb-4">About Page</h1>
-        <p className="text-lg text-gray-600">About page content will be here</p>
-      </div>
+    <div className="min-h-screen">
+      <AboutHero />
+      <OurStory />
+      <CoreValues />
+      <SeeTheSizzle />
     </div>
   );
 }

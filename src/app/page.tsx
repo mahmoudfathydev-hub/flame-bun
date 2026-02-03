@@ -1,4 +1,3 @@
-import React from "react";
 import Hero from "../components/Sections/Hero";
 import WhyChooseUs from "../components/Sections/WhyChooseUs";
 import ChefsSpecials from "../components/Sections/ChefsSpecials";
