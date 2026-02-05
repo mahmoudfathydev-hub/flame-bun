@@ -4,7 +4,7 @@
     "name": "French Fries",
     "description": "Crispy golden fries with sea salt",
     "price": 3.99,
-    "image": "/images/side1.png",
+    "image": "/images/French Fries.png",
     "category": "Sides"
   },
   {
@@ -12,7 +12,7 @@
     "name": "Onion Rings",
     "description": "Breaded and fried onion rings",
     "price": 4.99,
-    "image": "/images/side2.png",
+    "image": "/images/Onion Rings.png",
     "category": "Sides"
   },
   {
@@ -20,7 +20,7 @@
     "name": "Mozzarella Sticks",
     "description": "Breaded mozzarella with marinara",
     "price": 5.99,
-    "image": "/images/side3.png",
+    "image": "/images/Mozzarella Sticks.png",
     "category": "Sides"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Chicken Wings",
     "description": "Crispy chicken wings with your choice of sauce",
     "price": 8.99,
-    "image": "/images/side4.png",
+    "image": "/images/Chicken Wings.png",
     "category": "Sides"
   },
   {
@@ -36,7 +36,7 @@
     "name": "Loaded Fries",
     "description": "Fries topped with cheese, bacon, and sour cream",
     "price": 6.99,
-    "image": "/images/side5.png",
+    "image": "/images/Loaded Fries.png",
     "category": "Sides"
   },
   {
@@ -44,7 +44,7 @@
     "name": "Garlic Bread",
     "description": "Toasted garlic bread with herbs",
     "price": 4.49,
-    "image": "/images/side6.png",
+    "image": "/images/Garlic Bread.png",
     "category": "Sides"
   },
   {
@@ -52,7 +52,7 @@
     "name": "Coleslaw",
     "description": "Creamy coleslaw with fresh cabbage",
     "price": 3.49,
-    "image": "/images/side7.png",
+    "image": "/images/Coleslaw.png",
     "category": "Sides"
   },
   {
@@ -60,7 +60,7 @@
     "name": "Potato Wedges",
     "description": "Seasoned potato wedges with dipping sauce",
     "price": 4.99,
-    "image": "/images/side8.png",
+    "image": "/images/Potato Wedges.png",
     "category": "Sides"
   }
 ]

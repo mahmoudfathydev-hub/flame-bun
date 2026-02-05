@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, use } from "react";
 import { useRouter } from "next/navigation";
 import { useSelector, useDispatch } from "react-redux";
 import { setCurrentCategory } from "@/redux/menuSlice";
@@ -10,66 +10,74 @@ import SearchAndFilters from "../../menu/components/SearchAndFilters";
 import ItemGrid from "@/components/Global/ItemGrid";
 import SearchBar from "@/components/Global/SearchBar";
 import Pagination from "@/components/Global/Pagination";
-import { 
-  selectCurrentItems, 
-  selectFilteredItems, 
+import {
+  selectCurrentItems,
+  selectFilteredItems,
   selectPaginatedItems,
   setSearchTerm,
   setSelectedCategory,
   setSelectedSpiceLevel,
   setCurrentPage,
   addToCart,
-  toggleFavorite
+  toggleFavorite,
 } from "@/redux/menuSlice";
 
 interface MenuCategoryPageProps {
-  params: {
+  params: Promise<{
     category: string;
-  };
+  }>;
 }
 
 const MenuCategoryPage: React.FC<MenuCategoryPageProps> = ({ params }) => {
   const router = useRouter();
   const dispatch = useDispatch();
-  
+  const resolvedParams = use(params);
+
   const {
     searchTerm,
     selectedCategory,
     selectedSpiceLevel,
     currentPage,
-    currentCategory
+    currentCategory,
   } = useSelector((state: any) => state.menu);
 
   const menuState = useSelector((state: { menu: any }) => state.menu);
   const currentItems = selectCurrentItems({ menu: menuState });
-  const { items: paginatedItems, totalPages, totalItems } = selectPaginatedItems({ menu: menuState });
+  const {
+    items: paginatedItems,
+    totalPages,
+    totalItems,
+  } = selectPaginatedItems({ menu: menuState });
 
   useEffect(() => {
-    const validCategories = ['burgers', 'sides', 'drinks', 'desserts'];
-    if (validCategories.includes(params.category)) {
-      dispatch(setCurrentCategory(params.category));
+    const validCategories = ["burgers", "sides", "drinks", "desserts"];
+    if (validCategories.includes(resolvedParams.category)) {
+      dispatch(setCurrentCategory(resolvedParams.category));
     } else {
-      router.push('/menu/burgers');
+      router.push("/menu/burgers");
     }
-  }, [params.category, dispatch, router]);
+  }, [resolvedParams.category, dispatch, router]);
 
   const getCategoryTitle = (category: string) => {
     const titles: { [key: string]: string } = {
       burgers: "Burgers",
-      sides: "Sides", 
+      sides: "Sides",
       drinks: "Drinks",
-      desserts: "Desserts"
+      desserts: "Desserts",
     };
     return titles[category] || "Menu";
   };
 
-  const isBurgers = currentCategory === 'burgers';
+  const isBurgers = currentCategory === "burgers";
 
   return (
     <div className="min-h-screen bg-white max-w-310 mx-auto">
       <div className="relative z-10 container mx-auto px-4 py-8">
-        <MenuHeader totalBurgers={currentItems.length} title={getCategoryTitle(currentCategory)} />
-        
+        <MenuHeader
+          totalBurgers={currentItems.length}
+          title={getCategoryTitle(currentCategory)}
+        />
+
         <MenuNavigation />
 
         {isBurgers ? (
@@ -77,10 +85,21 @@ const MenuCategoryPage: React.FC<MenuCategoryPageProps> = ({ params }) => {
             searchTerm={searchTerm}
             setSearchTerm={(term) => dispatch(setSearchTerm(term))}
             selectedCategory={selectedCategory}
-            setSelectedCategory={(category) => dispatch(setSelectedCategory(category))}
+            setSelectedCategory={(category) =>
+              dispatch(setSelectedCategory(category))
+            }
             selectedSpiceLevel={selectedSpiceLevel}
-            setSelectedSpiceLevel={(level) => dispatch(setSelectedSpiceLevel(level))}
-            categories={["All", "Classic", "Spicy", "BBQ", "Gourmet", "Challenge"]}
+            setSelectedSpiceLevel={(level) =>
+              dispatch(setSelectedSpiceLevel(level))
+            }
+            categories={[
+              "All",
+              "Classic",
+              "Spicy",
+              "BBQ",
+              "Gourmet",
+              "Challenge",
+            ]}
             spiceLevels={["All", "Mild", "Medium", "Hot", "Extreme"]}
           />
         ) : (
@@ -97,10 +116,7 @@ const MenuCategoryPage: React.FC<MenuCategoryPageProps> = ({ params }) => {
             <span className="font-bold text-red-600">
               {paginatedItems.length}
             </span>{" "}
-            of{" "}
-            <span className="font-bold text-red-600">
-              {totalItems}
-            </span>{" "}
+            of <span className="font-bold text-red-600">{totalItems}</span>{" "}
             {currentCategory}
           </p>
         </div>

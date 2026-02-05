@@ -4,7 +4,7 @@
     "name": "Cola",
     "description": "Classic refreshing cola",
     "price": 2.99,
-    "image": "/images/drink1.png",
+    "image": "/images/cola.png",
     "category": "Drinks"
   },
   {
@@ -12,7 +12,7 @@
     "name": "Lemonade",
     "description": "Fresh squeezed lemonade",
     "price": 3.49,
-    "image": "/images/drink2.png",
+    "image": "/images/Lemonade.png",
     "category": "Drinks"
   },
   {
@@ -20,7 +20,7 @@
     "name": "Iced Tea",
     "description": "Sweet iced tea",
     "price": 2.49,
-    "image": "/images/drink3.png",
+    "image": "/images/Iced Tea.png",
     "category": "Drinks"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Orange Juice",
     "description": "Freshly squeezed orange juice",
     "price": 3.99,
-    "image": "/images/drink4.png",
+    "image": "/images/Orange Juice.png",
     "category": "Drinks"
   },
   {
@@ -36,7 +36,7 @@
     "name": "Milkshake",
     "description": "Creamy vanilla milkshake",
     "price": 4.99,
-    "image": "/images/drink5.png",
+    "image": "/images/Milkshake.png",
     "category": "Drinks"
   },
   {
@@ -44,7 +44,7 @@
     "name": "Coffee",
     "description": "Hot brewed coffee",
     "price": 2.99,
-    "image": "/images/drink6.png",
+    "image": "/images/coffee.png",
     "category": "Drinks"
   },
   {
@@ -52,7 +52,7 @@
     "name": "Water",
     "description": "Bottled spring water",
     "price": 1.99,
-    "image": "/images/drink7.png",
+    "image": "/images/water.png",
     "category": "Drinks"
   },
   {
@@ -60,7 +60,7 @@
     "name": "Energy Drink",
     "description": "Refreshing energy drink",
     "price": 3.49,
-    "image": "/images/drink8.png",
+    "image": "/images/Energy Drink.png",
     "category": "Drinks"
   }
 ]

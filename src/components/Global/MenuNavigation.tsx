@@ -1,12 +1,27 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
+import { useSelector } from "react-redux";
+import { selectCurrentItems } from "@/redux/menuSlice";
 
 const MenuNavigation: React.FC = () => {
+  const menuState = useSelector((state: { menu: any }) => state.menu);
+
+  const getItemsCount = (category: string) => {
+    const items = menuState.items[category as keyof typeof menuState.items];
+    return items ? items.length : 0;
+  };
+
   const menuItems = [
-    { name: "Burgers", href: "/menu/burgers", count: 70 },
-    { name: "Sides", href: "/menu/sides", count: 8 },
-    { name: "Drinks", href: "/menu/drinks", count: 8 },
-    { name: "Desserts", href: "/menu/desserts", count: 8 },
+    { name: "Burgers", href: "/menu/burgers", count: getItemsCount("burgers") },
+    { name: "Sides", href: "/menu/sides", count: getItemsCount("sides") },
+    { name: "Drinks", href: "/menu/drinks", count: getItemsCount("drinks") },
+    {
+      name: "Desserts",
+      href: "/menu/desserts",
+      count: getItemsCount("desserts"),
+    },
   ];
 
   return (

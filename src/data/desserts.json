@@ -4,7 +4,7 @@
     "name": "Chocolate Cake",
     "description": "Rich chocolate layer cake",
     "price": 6.99,
-    "image": "/images/dessert1.png",
+    "image": "/images/Chocolate Cake.png",
     "category": "Desserts"
   },
   {
@@ -12,15 +12,7 @@
     "name": "Ice Cream",
     "description": "Vanilla bean ice cream",
     "price": 4.99,
-    "image": "/images/dessert2.png",
-    "category": "Desserts"
-  },
-  {
-    "id": 303,
-    "name": "Brownie",
-    "description": "Warm chocolate brownie",
-    "price": 5.49,
-    "image": "/images/dessert3.png",
+    "image": "/images/Ice cream.png",
     "category": "Desserts"
   },
   {
@@ -28,7 +20,7 @@
     "name": "Apple Pie",
     "description": "Classic apple pie with cinnamon",
     "price": 5.99,
-    "image": "/images/dessert4.png",
+    "image": "/images/Apple Pie.png",
     "category": "Desserts"
   },
   {
@@ -36,7 +28,7 @@
     "name": "Cheesecake",
     "description": "New York style cheesecake",
     "price": 6.49,
-    "image": "/images/dessert5.png",
+    "image": "/images/Cheesecake.png",
     "category": "Desserts"
   },
   {
@@ -44,7 +36,7 @@
     "name": "Tiramisu",
     "description": "Italian coffee-flavored dessert",
     "price": 6.99,
-    "image": "/images/dessert6.png",
+    "image": "/images/Tiramisu.png",
     "category": "Desserts"
   },
   {
@@ -52,7 +44,7 @@
     "name": "Fruit Salad",
     "description": "Fresh seasonal fruit mix",
     "price": 4.49,
-    "image": "/images/dessert7.png",
+    "image": "/images/fruites salad.png",
     "category": "Desserts"
   },
   {
@@ -60,7 +52,7 @@
     "name": "Cookie",
     "description": "Warm chocolate chip cookie",
     "price": 2.99,
-    "image": "/images/dessert8.png",
+    "image": "/images/Cookie.png",
     "category": "Desserts"
   }
 ]
