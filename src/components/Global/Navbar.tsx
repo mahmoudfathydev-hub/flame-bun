@@ -124,12 +124,6 @@ const Navbar = () => {
                 Home
               </Link>
               <Link
-                href="/locations"
-                className={`block px-3 py-2 ${getLinkClass("/locations")}`}
-              >
-                Locations
-              </Link>
-              <Link
                 href="/about"
                 className={`block px-3 py-2 ${getLinkClass("/about")}`}
               >
