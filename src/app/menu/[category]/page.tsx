@@ -18,8 +18,6 @@ import {
   setSelectedCategory,
   setSelectedSpiceLevel,
   setCurrentPage,
-  addToCart,
-  toggleFavorite,
 } from "@/redux/menuSlice";
 
 interface MenuCategoryPageProps {
