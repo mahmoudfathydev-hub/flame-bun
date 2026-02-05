@@ -2,9 +2,25 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const pathname = usePathname();
+
+  const isActive = (path: string) => {
+    if (path === "/" && pathname === "/") return true;
+    if (path !== "/" && pathname.startsWith(path)) return true;
+    return false;
+  };
+
+  const getLinkClass = (path: string) => {
+    const baseClass = "font-medium transition-colors";
+    if (isActive(path)) {
+      return `${baseClass} text-red-600`;
+    }
+    return `${baseClass} text-gray-700 hover:text-red-600`;
+  };
 
   return (
     <nav className="bg-white shadow-sm sticky top-0 z-50">
@@ -30,35 +46,20 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
-            <Link
-              href="/"
-              className="text-gray-900 hover:text-red-600 font-medium transition-colors"
-            >
+            <Link href="/" className={getLinkClass("/")}>
               Home
             </Link>
-            <Link
-              href="/about"
-              className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-            >
+            <Link href="/about" className={getLinkClass("/about")}>
               About
             </Link>
-            <Link
-              href="/menu/burgers"
-              className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-            >
+            <Link href="/menu/burgers" className={getLinkClass("/menu")}>
               Menu
             </Link>
-            <Link
-              href="/cart"
-              className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-            >
+            <Link href="/cart" className={getLinkClass("/cart")}>
               Cart
             </Link>
-            <Link
-              href="/favourites"
-              className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-            >
-              Favourite
+            <Link href="/favorites" className={getLinkClass("/favorites")}>
+              Favorites
             </Link>
             <button className="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors font-medium">
               Order Online
@@ -119,36 +120,45 @@ const Navbar = () => {
         {isMenuOpen && (
           <div className="md:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
-              <Link
-                href="/"
-                className="block px-3 py-2 text-gray-900 hover:text-red-600 font-medium"
-              >
+              <Link href="/" className={`block px-3 py-2 ${getLinkClass("/")}`}>
                 Home
               </Link>
               <Link
                 href="/locations"
-                className="block px-3 py-2 text-gray-700 hover:text-red-600 font-medium"
+                className={`block px-3 py-2 ${getLinkClass("/locations")}`}
               >
                 Locations
               </Link>
               <Link
                 href="/about"
-                className="block px-3 py-2 text-gray-700 hover:text-red-600 font-medium"
+                className={`block px-3 py-2 ${getLinkClass("/about")}`}
               >
                 About
               </Link>
               <Link
                 href="/menu/burgers"
-                className="block px-3 py-2 text-gray-700 hover:text-red-600 font-medium"
+                className={`block px-3 py-2 ${getLinkClass("/menu")}`}
               >
                 Menu
+              </Link>
+              <Link
+                href="/favorites"
+                className={`block px-3 py-2 ${getLinkClass("/favorites")}`}
+              >
+                Favorites
+              </Link>
+              <Link
+                href="/cart"
+                className={`block px-3 py-2 ${getLinkClass("/cart")}`}
+              >
+                Cart
               </Link>
               <button className="w-full text-left bg-red-600 text-white px-3 py-2 rounded-lg hover:bg-red-700 font-medium mt-2">
                 Order Online
               </button>
               <Link
                 href="/login"
-                className="block px-3 py-2 text-gray-700 hover:text-red-600 font-medium"
+                className={`block px-3 py-2 ${getLinkClass("/login")}`}
               >
                 <div className="flex items-center space-x-2">
                   <svg

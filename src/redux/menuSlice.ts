@@ -4,6 +4,15 @@ import sidesData from "@/data/sides.json";
 import drinksData from "@/data/drinks.json";
 import dessertsData from "@/data/desserts.json";
 
+interface Nutrition {
+  calories: number;
+  protein: number;
+  carbs: number;
+  fat: number;
+  fiber: number;
+  sodium: number;
+}
+
 interface MenuItem {
   id: number;
   name: string;
@@ -13,6 +22,13 @@ interface MenuItem {
   category: string;
   spiceLevel?: string;
   isBestSeller?: boolean;
+  ingredients?: string[];
+  nutrition?: Nutrition;
+  allergens?: string[];
+  dietary?: string[];
+  prepTime?: string;
+  servingSize?: string;
+  customizations?: string[];
 }
 
 interface MenuState {
@@ -29,7 +45,10 @@ interface MenuState {
   currentPage: number;
   itemsPerPage: number;
   favorites: number[];
-  cart: MenuItem[];
+  productModal: {
+    isOpen: boolean;
+    selectedProduct: MenuItem | null;
+  };
 }
 
 const initialState: MenuState = {
@@ -46,7 +65,10 @@ const initialState: MenuState = {
   currentPage: 1,
   itemsPerPage: 8,
   favorites: [],
-  cart: [],
+  productModal: {
+    isOpen: false,
+    selectedProduct: null,
+  },
 };
 
 const menuSlice = createSlice({
@@ -72,30 +94,14 @@ const menuSlice = createSlice({
     setCurrentPage: (state, action: PayloadAction<number>) => {
       state.currentPage = action.payload;
     },
-    toggleFavorite: (state, action: PayloadAction<number>) => {
-      const itemId = action.payload;
-      if (state.favorites.includes(itemId)) {
-        state.favorites = state.favorites.filter((id) => id !== itemId);
-      } else {
-        state.favorites.push(itemId);
-      }
+    // toggleFavorite removed - using favoritesSlice instead
+    openProductModal: (state, action: PayloadAction<MenuItem>) => {
+      state.productModal.isOpen = true;
+      state.productModal.selectedProduct = action.payload;
     },
-    addToCart: (state, action: PayloadAction<MenuItem>) => {
-      const existingItem = state.cart.find(
-        (item) => item.id === action.payload.id,
-      );
-      if (existingItem) {
-        // If item exists, you could increment quantity here
-        console.log("Item already in cart");
-      } else {
-        state.cart.push(action.payload);
-      }
-    },
-    removeFromCart: (state, action: PayloadAction<number>) => {
-      state.cart = state.cart.filter((item) => item.id !== action.payload);
-    },
-    clearCart: (state) => {
-      state.cart = [];
+    closeProductModal: (state) => {
+      state.productModal.isOpen = false;
+      state.productModal.selectedProduct = null;
     },
   },
 });
@@ -106,10 +112,9 @@ export const {
   setSelectedCategory,
   setSelectedSpiceLevel,
   setCurrentPage,
-  toggleFavorite,
-  addToCart,
-  removeFromCart,
-  clearCart,
+  // toggleFavorite,
+  openProductModal,
+  closeProductModal,
 } = menuSlice.actions;
 
 export default menuSlice.reducer;
@@ -160,10 +165,6 @@ export const selectPaginatedItems = (state: { menu: MenuState }) => {
   };
 };
 
-export const selectFavorites = (state: { menu: MenuState }) =>
-  state.menu.favorites;
-export const selectCart = (state: { menu: MenuState }) => state.menu.cart;
-export const selectCartTotal = (state: { menu: MenuState }) =>
-  state.menu.cart.reduce((total, item) => total + item.price, 0);
-export const selectCartCount = (state: { menu: MenuState }) =>
-  state.menu.cart.length;
+// export const selectFavorites = (state: { menu: MenuState }) => state.menu.favorites;
+export const selectProductModal = (state: { menu: MenuState }) =>
+  state.menu.productModal;

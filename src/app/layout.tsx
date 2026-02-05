@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "../components/Global/Navbar";
 import Footer from "../components/Global/Footer";
 import ReduxProvider from "../redux/ReduxProvider";
+import Toaster from "../components/Global/Toaster";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,6 +36,7 @@ export default function RootLayout({
           <Navbar />
           {children}
           <Footer />
+          <Toaster />
         </ReduxProvider>
       </body>
     </html>

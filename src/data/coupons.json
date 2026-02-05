@@ -1,0 +1,22 @@
+[
+  {
+    "code": "FLAME20",
+    "discount": 0.3,
+    "description": "30% off your order"
+  },
+  {
+    "code": "BUN40",
+    "discount": 0.4,
+    "description": "40% off your order"
+  },
+  {
+    "code": "HOT25",
+    "discount": 0.25,
+    "description": "25% off your order"
+  },
+  {
+    "code": "GRILL15",
+    "discount": 0.1,
+    "description": "10% off your order"
+  }
+]

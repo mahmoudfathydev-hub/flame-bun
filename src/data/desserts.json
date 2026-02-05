@@ -5,7 +5,36 @@
     "description": "Rich chocolate layer cake",
     "price": 6.99,
     "image": "/images/Chocolate Cake.png",
-    "category": "Desserts"
+    "category": "Desserts",
+    "ingredients": [
+      "Dark Chocolate",
+      "All-Purpose Flour",
+      "Sugar",
+      "Eggs",
+      "Butter",
+      "Cocoa Powder",
+      "Vanilla Extract",
+      "Heavy Cream"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 6,
+      "carbs": 58,
+      "fat": 22,
+      "fiber": 3,
+      "sodium": 280
+    },
+    "allergens": ["Gluten", "Dairy", "Eggs", "Soy"],
+    "dietary": ["Vegetarian"],
+    "prepTime": "5 minutes",
+    "servingSize": "1 slice (150g)",
+    "customizations": [
+      "Extra Chocolate Sauce (+$1.00)",
+      "Add Vanilla Ice Cream (+$1.50)",
+      "Whipped Cream (+$0.50)",
+      "Chocolate Sprinkles (+$0.50)",
+      "Gluten-Free Option (+$2.00)"
+    ]
   },
   {
     "id": 302,
@@ -13,7 +42,34 @@
     "description": "Vanilla bean ice cream",
     "price": 4.99,
     "image": "/images/Ice cream.png",
-    "category": "Desserts"
+    "category": "Desserts",
+    "ingredients": [
+      "Fresh Cream",
+      "Vanilla Beans",
+      "Sugar",
+      "Egg Yolks",
+      "Milk",
+      "Natural Vanilla Extract"
+    ],
+    "nutrition": {
+      "calories": 280,
+      "protein": 4,
+      "carbs": 32,
+      "fat": 16,
+      "fiber": 0,
+      "sodium": 85
+    },
+    "allergens": ["Dairy", "Eggs", "Soy"],
+    "dietary": ["Vegetarian"],
+    "prepTime": "2 minutes",
+    "servingSize": "1 scoop (120g)",
+    "customizations": [
+      "Extra Scoop (+$2.50)",
+      "Chocolate Fudge (+$1.00)",
+      "Caramel Sauce (+$1.00)",
+      "Nuts Topping (+$0.75)",
+      "Vegan Option (+$1.50)"
+    ]
   },
   {
     "id": 304,
@@ -21,7 +77,36 @@
     "description": "Classic apple pie with cinnamon",
     "price": 5.99,
     "image": "/images/Apple Pie.png",
-    "category": "Desserts"
+    "category": "Desserts",
+    "ingredients": [
+      "Fresh Apples",
+      "Pie Crust",
+      "Cinnamon",
+      "Sugar",
+      "Butter",
+      "Lemon Juice",
+      "All-Purpose Flour",
+      "Nutmeg"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 3,
+      "carbs": 52,
+      "fat": 18,
+      "fiber": 4,
+      "sodium": 220
+    },
+    "allergens": ["Gluten", "Dairy", "Eggs"],
+    "dietary": ["Vegetarian"],
+    "prepTime": "3 minutes",
+    "servingSize": "1 slice (160g)",
+    "customizations": [
+      "Extra Cinnamon (+$0.25)",
+      "Vanilla Ice Cream (+$1.50)",
+      "Cheddar Cheese (+$1.00)",
+      "Caramel Sauce (+$1.00)",
+      "Gluten-Free Crust (+$2.00)"
+    ]
   },
   {
     "id": 305,
@@ -29,7 +114,36 @@
     "description": "New York style cheesecake",
     "price": 6.49,
     "image": "/images/Cheesecake.png",
-    "category": "Desserts"
+    "category": "Desserts",
+    "ingredients": [
+      "Cream Cheese",
+      "Sugar",
+      "Eggs",
+      "Sour Cream",
+      "Vanilla Extract",
+      "Graham Cracker Crust",
+      "Butter",
+      "Lemon Zest"
+    ],
+    "nutrition": {
+      "calories": 450,
+      "protein": 8,
+      "carbs": 45,
+      "fat": 28,
+      "fiber": 1,
+      "sodium": 350
+    },
+    "allergens": ["Gluten", "Dairy", "Eggs"],
+    "dietary": ["Vegetarian"],
+    "prepTime": "4 minutes",
+    "servingSize": "1 slice (140g)",
+    "customizations": [
+      "Berry Compote (+$1.25)",
+      "Caramel Sauce (+$1.00)",
+      "Chocolate Drizzle (+$1.00)",
+      "Extra Sour Cream (+$0.75)",
+      "Gluten-Free Crust (+$2.00)"
+    ]
   },
   {
     "id": 306,
@@ -37,7 +151,36 @@
     "description": "Italian coffee-flavored dessert",
     "price": 6.99,
     "image": "/images/Tiramisu.png",
-    "category": "Desserts"
+    "category": "Desserts",
+    "ingredients": [
+      "Ladyfinger Cookies",
+      "Espresso Coffee",
+      "Mascarpone Cheese",
+      "Egg Yolks",
+      "Sugar",
+      "Cocoa Powder",
+      "Dark Rum",
+      "Heavy Cream"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 6,
+      "carbs": 42,
+      "fat": 20,
+      "fiber": 2,
+      "sodium": 180
+    },
+    "allergens": ["Gluten", "Dairy", "Eggs", "Alcohol"],
+    "dietary": ["Vegetarian"],
+    "prepTime": "3 minutes",
+    "servingSize": "1 portion (130g)",
+    "customizations": [
+      "Extra Cocoa Powder (+$0.25)",
+      "Coffee Liqueur (+$1.00)",
+      "Extra Mascarpone (+$1.50)",
+      "Chocolate Shavings (+$0.75)",
+      "Non-Alcoholic Version (+$0.00)"
+    ]
   },
   {
     "id": 307,
@@ -45,7 +188,36 @@
     "description": "Fresh seasonal fruit mix",
     "price": 4.49,
     "image": "/images/fruites salad.png",
-    "category": "Desserts"
+    "category": "Desserts",
+    "ingredients": [
+      "Seasonal Berries",
+      "Melon Chunks",
+      "Grapes",
+      "Pineapple",
+      "Kiwi",
+      "Orange Segments",
+      "Mint Leaves",
+      "Honey-Lime Dressing"
+    ],
+    "nutrition": {
+      "calories": 120,
+      "protein": 2,
+      "carbs": 28,
+      "fat": 0.5,
+      "fiber": 4,
+      "sodium": 15
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free", "Dairy-Free"],
+    "prepTime": "2 minutes",
+    "servingSize": "1 bowl (200g)",
+    "customizations": [
+      "Extra Berries (+$1.00)",
+      "No Dressing (+$0.00)",
+      "Add Yogurt (+$1.25)",
+      "Extra Honey (+$0.50)",
+      "Large Portion (+$2.00)"
+    ]
   },
   {
     "id": 308,
@@ -53,6 +225,35 @@
     "description": "Warm chocolate chip cookie",
     "price": 2.99,
     "image": "/images/Cookie.png",
-    "category": "Desserts"
+    "category": "Desserts",
+    "ingredients": [
+      "All-Purpose Flour",
+      "Chocolate Chips",
+      "Butter",
+      "Sugar",
+      "Brown Sugar",
+      "Eggs",
+      "Vanilla Extract",
+      "Baking Soda"
+    ],
+    "nutrition": {
+      "calories": 220,
+      "protein": 3,
+      "carbs": 28,
+      "fat": 12,
+      "fiber": 1,
+      "sodium": 180
+    },
+    "allergens": ["Gluten", "Dairy", "Eggs", "Soy"],
+    "dietary": ["Vegetarian"],
+    "prepTime": "1 minute",
+    "servingSize": "1 cookie (60g)",
+    "customizations": [
+      "Extra Chocolate Chips (+$0.75)",
+      "Add Nuts (+$0.50)",
+      "With Sea Salt (+$0.25)",
+      "Gluten-Free (+$1.50)",
+      "Cookie Sandwich with Ice Cream (+$2.00)"
+    ]
   }
 ]

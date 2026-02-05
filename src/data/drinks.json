@@ -5,7 +5,34 @@
     "description": "Classic refreshing cola",
     "price": 2.99,
     "image": "/images/cola.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": [
+      "Carbonated Water",
+      "Sugar",
+      "Caramel Color",
+      "Phosphoric Acid",
+      "Natural Flavors",
+      "Caffeine"
+    ],
+    "nutrition": {
+      "calories": 140,
+      "protein": 0,
+      "carbs": 39,
+      "fat": 0,
+      "fiber": 0,
+      "sodium": 45
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free"],
+    "prepTime": "Immediate",
+    "servingSize": "12 oz (355ml)",
+    "customizations": [
+      "Large Size (+$1.00)",
+      "Extra Ice (+$0.00)",
+      "Lemon Slice (+$0.25)",
+      "Diet Version (+$0.00)",
+      "No Ice (+$0.00)"
+    ]
   },
   {
     "id": 202,
@@ -13,7 +40,34 @@
     "description": "Fresh squeezed lemonade",
     "price": 3.49,
     "image": "/images/Lemonade.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": [
+      "Fresh Lemons",
+      "Water",
+      "Sugar",
+      "Ice",
+      "Lemon Zest",
+      "Mint Leaves"
+    ],
+    "nutrition": {
+      "calories": 120,
+      "protein": 0,
+      "carbs": 32,
+      "fat": 0,
+      "fiber": 0,
+      "sodium": 15
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free", "Dairy-Free"],
+    "prepTime": "2 minutes",
+    "servingSize": "16 oz (473ml)",
+    "customizations": [
+      "Extra Sweet (+$0.50)",
+      "Less Sweet (+$0.00)",
+      "Add Strawberries (+$1.00)",
+      "Sparkling Water (+$0.50)",
+      "Large Size (+$1.25)"
+    ]
   },
   {
     "id": 203,
@@ -21,7 +75,34 @@
     "description": "Sweet iced tea",
     "price": 2.49,
     "image": "/images/Iced Tea.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": [
+      "Black Tea",
+      "Water",
+      "Sugar",
+      "Ice",
+      "Lemon Slices",
+      "Tea Bags"
+    ],
+    "nutrition": {
+      "calories": 80,
+      "protein": 0,
+      "carbs": 22,
+      "fat": 0,
+      "fiber": 0,
+      "sodium": 10
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free"],
+    "prepTime": "1 minute",
+    "servingSize": "16 oz (473ml)",
+    "customizations": [
+      "Unsweetened (+$0.00)",
+      "Extra Sweet (+$0.50)",
+      "Peach Flavor (+$0.75)",
+      "Raspberry Flavor (+$0.75)",
+      "Large Size (+$1.00)"
+    ]
   },
   {
     "id": 204,
@@ -29,7 +110,27 @@
     "description": "Freshly squeezed orange juice",
     "price": 3.99,
     "image": "/images/Orange Juice.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": ["Fresh Oranges", "Ice", "Orange Zest"],
+    "nutrition": {
+      "calories": 110,
+      "protein": 2,
+      "carbs": 26,
+      "fat": 0,
+      "fiber": 0.5,
+      "sodium": 5
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free", "Dairy-Free"],
+    "prepTime": "3 minutes",
+    "servingSize": "12 oz (355ml)",
+    "customizations": [
+      "Pulp-Free (+$0.25)",
+      "Extra Pulp (+$0.25)",
+      "Add Carrot (+$0.75)",
+      "Add Ginger (+$0.50)",
+      "Large Size (+$1.50)"
+    ]
   },
   {
     "id": 205,
@@ -37,7 +138,34 @@
     "description": "Creamy vanilla milkshake",
     "price": 4.99,
     "image": "/images/Milkshake.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": [
+      "Vanilla Ice Cream",
+      "Whole Milk",
+      "Whipped Cream",
+      "Vanilla Extract",
+      "Sugar",
+      "Maraschino Cherry"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 8,
+      "carbs": 52,
+      "fat": 16,
+      "fiber": 0,
+      "sodium": 150
+    },
+    "allergens": ["Dairy", "Soy"],
+    "dietary": ["Vegetarian"],
+    "prepTime": "4 minutes",
+    "servingSize": "16 oz (473ml)",
+    "customizations": [
+      "Chocolate Syrup (+$0.75)",
+      "Caramel Sauce (+$0.75)",
+      "Extra Thick (+$1.00)",
+      "Add Sprinkles (+$0.50)",
+      "Lactose-Free (+$1.00)"
+    ]
   },
   {
     "id": 206,
@@ -45,7 +173,32 @@
     "description": "Hot brewed coffee",
     "price": 2.99,
     "image": "/images/coffee.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": [
+      "Coffee Beans",
+      "Water",
+      "Milk (Optional)",
+      "Sugar (Optional)"
+    ],
+    "nutrition": {
+      "calories": 5,
+      "protein": 0.3,
+      "carbs": 0,
+      "fat": 0,
+      "fiber": 0,
+      "sodium": 5
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free", "Dairy-Free"],
+    "prepTime": "3 minutes",
+    "servingSize": "12 oz (355ml)",
+    "customizations": [
+      "Extra Shot (+$1.00)",
+      "Oat Milk (+$0.75)",
+      "Almond Milk (+$0.75)",
+      "Flavored Syrup (+$0.50)",
+      "Decaf (+$0.00)"
+    ]
   },
   {
     "id": 207,
@@ -53,7 +206,27 @@
     "description": "Bottled spring water",
     "price": 1.99,
     "image": "/images/water.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": ["Spring Water", "Natural Minerals", "Ozone"],
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fiber": 0,
+      "sodium": 10
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free", "Dairy-Free", "Keto"],
+    "prepTime": "Immediate",
+    "servingSize": "16.9 oz (500ml)",
+    "customizations": [
+      "Large Bottle (+$1.00)",
+      "With Lemon (+$0.25)",
+      "With Lime (+$0.25)",
+      "Room Temperature (+$0.00)",
+      "Sparkling (+$0.50)"
+    ]
   },
   {
     "id": 208,
@@ -61,6 +234,34 @@
     "description": "Refreshing energy drink",
     "price": 3.49,
     "image": "/images/Energy Drink.png",
-    "category": "Drinks"
+    "category": "Drinks",
+    "ingredients": [
+      "Carbonated Water",
+      "Sugar",
+      "Taurine",
+      "Caffeine",
+      "B Vitamins",
+      "Natural Flavors",
+      "Guarana Extract"
+    ],
+    "nutrition": {
+      "calories": 110,
+      "protein": 0,
+      "carbs": 28,
+      "fat": 0,
+      "fiber": 0,
+      "sodium": 80
+    },
+    "allergens": [],
+    "dietary": ["Vegan", "Gluten-Free"],
+    "prepTime": "Immediate",
+    "servingSize": "8.4 oz (250ml)",
+    "customizations": [
+      "Sugar-Free (+$0.00)",
+      "Extra Ice (+$0.00)",
+      "Large Can (+$1.50)",
+      "With Juice Mix (+$1.00)",
+      "Zero Calorie Version (+$0.25)"
+    ]
   }
 ]

@@ -1,6 +1,19 @@
 import React from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { addToCart, toggleFavorite, selectFavorites } from "@/redux/menuSlice";
+import {
+  openProductModal,
+} from "@/redux/menuSlice";
+import { addToCart as addToCartAction, addToast } from "@/redux/cartSlice";
+import { useReduxFavorites } from "@/hooks/useReduxFavorites";
+
+interface Nutrition {
+  calories: number;
+  protein: number;
+  carbs: number;
+  fat: number;
+  fiber: number;
+  sodium: number;
+}
 
 interface MenuItem {
   id: number;
@@ -11,6 +24,13 @@ interface MenuItem {
   category: string;
   spiceLevel?: string;
   isBestSeller?: boolean;
+  ingredients?: string[];
+  nutrition?: Nutrition;
+  allergens?: string[];
+  dietary?: string[];
+  prepTime?: string;
+  servingSize?: string;
+  customizations?: string[];
 }
 
 interface MenuItemCardProps {
@@ -19,8 +39,9 @@ interface MenuItemCardProps {
 
 const MenuItemCard: React.FC<MenuItemCardProps> = ({ item }) => {
   const dispatch = useDispatch();
-  const favorites = useSelector(selectFavorites);
-  const isFavorite = favorites.includes(item.id);
+  const { toggleFavorite, isFavorite: checkIsFavorite } = useReduxFavorites();
+  const isFavorite = checkIsFavorite(item.id);
+
   const getSpiceColor = (level?: string) => {
     switch (level) {
       case "Mild":
@@ -51,8 +72,15 @@ const MenuItemCard: React.FC<MenuItemCardProps> = ({ item }) => {
     }
   };
 
+  const handleCardClick = () => {
+    dispatch(openProductModal(item));
+  };
+
   return (
-    <div className="bg-white rounded-2xl overflow-hidden border border-gray-200 hover:border-gray-300 transition-all duration-500 transform hover:scale-105 shadow-lg hover:shadow-xl relative group">
+    <div
+      className="bg-white rounded-2xl overflow-hidden border border-gray-200 hover:border-gray-300 transition-all duration-500 transform hover:scale-105 shadow-lg hover:shadow-xl relative group cursor-pointer"
+      onClick={handleCardClick}
+    >
       <div className="relative">
         <img
           src={item.image}
@@ -79,25 +107,45 @@ const MenuItemCard: React.FC<MenuItemCardProps> = ({ item }) => {
         )}
 
         {/* Hover Icons */}
+        {/* Hover Icons */}
         <div className="absolute top-1/2 -translate-y-1/2 -right-4 opacity-0 group-hover:right-4 group-hover:opacity-100 transition-all duration-300 ease-out flex flex-col gap-2">
           <button
-            className="bg-white/90 backdrop-blur-sm p-2 rounded-full shadow-lg hover:bg-red-50 hover:scale-110 transition-all duration-200"
+            className={`bg-white/90 backdrop-blur-sm p-2 rounded-full shadow-lg transition-all duration-200 ${isFavorite ? "bg-red-50 hover:bg-red-100" : "hover:bg-red-50 hover:scale-110"}`}
             onClick={(e) => {
               e.stopPropagation();
-              dispatch(toggleFavorite(item.id));
+              toggleFavorite(item.id);
+              if (!isFavorite) {
+                dispatch(addToast({
+                  id: Date.now().toString(),
+                  name: item.name,
+                  image: item.image,
+                  message: "Added to favorites",
+                  type: "favorite"
+                }));
+              } else {
+                dispatch(addToast({
+                  id: Date.now().toString(),
+                  name: item.name,
+                  image: item.image,
+                  message: "Removed from favorites",
+                  type: "info"
+                }));
+              }
             }}
-            title="Add to favorites"
+            title={isFavorite ? "Remove from favorites" : "Add to favorites"}
           >
             <svg
-              className={`w-5 h-5 ${isFavorite ? "text-red-600 fill-current" : "text-red-500"}`}
+              className={`w-5 h-5 ${isFavorite ? "text-red-600 fill-red-600" : "text-gray-400 hover:text-red-500"}`}
               fill={isFavorite ? "currentColor" : "none"}
               stroke="currentColor"
-              viewBox="0 0 20 20"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
             >
               <path
-                fillRule="evenodd"
-                d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
-                clipRule="evenodd"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
               />
             </svg>
           </button>
@@ -105,7 +153,16 @@ const MenuItemCard: React.FC<MenuItemCardProps> = ({ item }) => {
             className="bg-white/90 backdrop-blur-sm p-2 rounded-full shadow-lg hover:bg-blue-50 hover:scale-110 transition-all duration-200"
             onClick={(e) => {
               e.stopPropagation();
-              dispatch(addToCart(item));
+              dispatch(
+                addToCartAction({
+                  id: item.id.toString(),
+                  name: item.name,
+                  customizations: [],
+                  quantity: 1,
+                  price: item.price,
+                  image: item.image,
+                }),
+              );
             }}
             title="Add to cart"
           >
@@ -144,12 +201,27 @@ const MenuItemCard: React.FC<MenuItemCardProps> = ({ item }) => {
           <span className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded">
             {item.category}
           </span>
-          <button className="bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-red-700 transition-all duration-300">
+          <button
+            className="bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-red-700 transition-all duration-300"
+            onClick={(e) => {
+              e.stopPropagation();
+              dispatch(
+                addToCartAction({
+                  id: item.id.toString(),
+                  name: item.name,
+                  customizations: [],
+                  quantity: 1,
+                  price: item.price,
+                  image: item.image,
+                }),
+              );
+            }}
+          >
             Order Now
           </button>
         </div>
       </div>
-    </div>
+    </div >
   );
 };
 
